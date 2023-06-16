@@ -1,19 +1,22 @@
 package javapractice;
 
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
 public class MissingNumberInArr {
     public static void main (String []args){
-        Map<Integer,Integer> map = new HashMap<>();
         int arr[] = {1, 2, 4, 6, 3, 7, 8};
-        int missingNum = 1;
+        Arrays.sort(arr);
+        int missingNum = arr[0];
         for(int i=0;i<arr.length-1;i++){
+            System.out.println("Comparing "+arr[i]+" with "+missingNum);
             if(arr[i]==missingNum){
                 missingNum++;
             }
             else{
-                missingNum=arr[i];
+                System.out.println("Missing number:"+missingNum);
+                break;
             }
         }
     }

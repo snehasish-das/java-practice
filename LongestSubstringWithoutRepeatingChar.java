@@ -9,7 +9,7 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-//Java Program To Find Longest Substring Without Repeating Characters
+//Java Program To Find the longest substring without repeating characters
 public class LongestSubstringWithoutRepeatingChar {
     public static void main(String[] sd){
         String str = "javapractice";

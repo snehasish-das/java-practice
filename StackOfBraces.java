@@ -5,7 +5,7 @@ import java.util.Stack;
 public class StackOfBraces {
     public static void main(String []argh)
     {
-        String input = "{}()))(()()({}}{}";
+        String input = "[{(())}]";
         if(isBalanced(input)){
             System.out.println(input+" is balanced");
         }

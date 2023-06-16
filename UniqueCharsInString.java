@@ -6,9 +6,10 @@ import java.util.Collections;
 public class UniqueCharsInString {
     public static void main(String[] args){
         String str = "DuplicateCharacters";
-        char[] charArr = new char[str.length()];
+        System.out.println("Unique chars: "+uniqueChars(str));
+        /*char[] charArr = new char[str.length()];
         int lastIndex=0;
-        
+
         for(int i=0; i<str.length(); i++){
             boolean isCharExists=false;
             for(int j=0;j<charArr.length;j++) {
@@ -25,6 +26,16 @@ public class UniqueCharsInString {
         }
         for(int j=0;j<charArr.length;j++) {
             System.out.print(charArr[j]);
+        }*/
+    }
+
+    private static String uniqueChars(String str) {
+        String uniqueChars= String.valueOf(str.charAt(0));
+        for (int i=1; i<str.length(); i++){
+            if(!uniqueChars.contains(String.valueOf(str.charAt(i)))){
+                uniqueChars+=String.valueOf(str.charAt(i));
+            }
         }
+        return uniqueChars;
     }
 }
