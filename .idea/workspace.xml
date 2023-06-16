@@ -3,10 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="abd9323c-41fd-4dc2-b2cd-52d4080d2e6c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LongestSubstringWithoutRepeatingChar.java" beforeDir="false" afterPath="$PROJECT_DIR$/LongestSubstringWithoutRepeatingChar.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MissingNumberInArr.java" beforeDir="false" afterPath="$PROJECT_DIR$/MissingNumberInArr.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StackOfBraces.java" beforeDir="false" afterPath="$PROJECT_DIR$/StackOfBraces.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UniqueCharsInString.java" beforeDir="false" afterPath="$PROJECT_DIR$/UniqueCharsInString.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Palindrome.java" beforeDir="false" afterPath="$PROJECT_DIR$/Palindrome.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,9 +37,9 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.MissingNumberInArr">
-    <configuration name="LongestSubstringWithoutRepeatingChar" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.LongestSubstringWithoutRepeatingChar" />
+  <component name="RunManager" selected="Application.Palindrome">
+    <configuration name="MissingNumberInArr" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.MissingNumberInArr" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -54,8 +51,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MissingNumberInArr" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.MissingNumberInArr" />
+    <configuration name="Palindrome" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.Palindrome" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -108,11 +105,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Palindrome" />
         <item itemvalue="Application.MissingNumberInArr" />
         <item itemvalue="Application.UniqueCharsInString" />
         <item itemvalue="Application.StackOfBraces" />
         <item itemvalue="Application.PermutationOfString" />
-        <item itemvalue="Application.LongestSubstringWithoutRepeatingChar" />
       </list>
     </recent_temporary>
   </component>
