@@ -2,8 +2,10 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="abd9323c-41fd-4dc2-b2cd-52d4080d2e6c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/UberInterviewConverge.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Palindrome.java" beforeDir="false" afterPath="$PROJECT_DIR$/Palindrome.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RemoveDuplicateChar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/UniqueCharsInString.java" beforeDir="false" afterPath="$PROJECT_DIR$/UniqueCharsInString.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,7 +39,7 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Palindrome">
+  <component name="RunManager" selected="Application.UberInterviewConverge">
     <configuration name="MissingNumberInArr" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="javapractice.MissingNumberInArr" />
       <module name="javapractice" />
@@ -64,8 +66,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="PermutationOfString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.PermutationOfString" />
+    <configuration name="RemoveDuplicateChar" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.RemoveDuplicateChar" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -77,8 +79,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StackOfBraces" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.StackOfBraces" />
+    <configuration name="UberInterviewConverge" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.UberInterviewConverge" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -105,11 +107,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.UberInterviewConverge" />
+        <item itemvalue="Application.UniqueCharsInString" />
+        <item itemvalue="Application.RemoveDuplicateChar" />
         <item itemvalue="Application.Palindrome" />
         <item itemvalue="Application.MissingNumberInArr" />
-        <item itemvalue="Application.UniqueCharsInString" />
-        <item itemvalue="Application.StackOfBraces" />
-        <item itemvalue="Application.PermutationOfString" />
       </list>
     </recent_temporary>
   </component>
