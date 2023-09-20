@@ -16,7 +16,7 @@ public class DuplicateWordOccurrences {
 
     private static void viaHashSet(String str) {
         HashSet<String> hashSet = new HashSet<>();
-        for(String s : str.split(" ")){
+        for(String s : str.split("\\s+")){
             if(!hashSet.add(s))
                 System.out.println("The string "+s+ " is duplicate");
         }
@@ -24,7 +24,7 @@ public class DuplicateWordOccurrences {
 
     public static void viaLinkedHashMap(String str){
         LinkedHashMap<String,Integer> linkedHashMap= new LinkedHashMap<>();
-        for(String currStr:str.split(" ")){
+        for(String currStr:str.split("\\s+")){
             if(linkedHashMap.containsKey(currStr)){
                 linkedHashMap.put(currStr,
                         linkedHashMap.get(currStr)+1);

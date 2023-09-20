@@ -35,14 +35,11 @@ public class ReverseStringWithSpace {
             if (inputStringArray[i] != ' ')
             {
                 //If resultArray already has space at index j then decrementing 'j'
-
                 if(resultArray[j] == ' ')
                 {
                     j--;
                 }
-
                 resultArray[j] = inputStringArray[i];
-
                 j--;
             }
         }

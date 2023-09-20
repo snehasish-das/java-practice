@@ -15,34 +15,30 @@ public class StackOfBraces {
     }
 
     private static boolean isBalanced(String input) {
-        boolean flag=true;
         Stack<Character> stack = new Stack();
         for(int i=0; i<input.length(); i++){
             if(input.charAt(i) == '[' || input.charAt(i) == '{' || input.charAt(i) == '(' ){
-                System.out.println("Pushing "+input.charAt(i));
+                //System.out.println("Pushing "+input.charAt(i));
                 stack.push(input.charAt(i));
             }
             else{
                 try {
                     char ch = stack.pop();
-                    System.out.println("Popped " + ch);
+                    //System.out.println("Popped " + ch);
                     if (input.charAt(i) == ')') {
-                        System.out.println("checking )");
+                        //System.out.println("checking )");
                         if (ch == '}' || ch == ']') {
-                            flag = false;
-                            break;
+                            return false;
                         }
                     } else if (input.charAt(i) == '}') {
-                        System.out.println("checking }");
+                        //System.out.println("checking }");
                         if (ch == ')' || ch == ']') {
-                            flag = false;
-                            break;
+                            return false;
                         }
                     } else {
-                        System.out.println("checking ]");
+                        //System.out.println("checking ]");
                         if (ch == ')' || ch == '}') {
-                            flag = false;
-                            break;
+                            return false;
                         }
                     }
                 }
@@ -52,9 +48,9 @@ public class StackOfBraces {
             }
         }
         if(!stack.isEmpty()){
-            System.out.println("final stack is not empty");
-            flag = false;
+            //System.out.println("final stack is not empty");
+            return false;
         }
-        return flag;
+        return true;
     }
 }
