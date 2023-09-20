@@ -3,7 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="abd9323c-41fd-4dc2-b2cd-52d4080d2e6c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my/practice/Anagram.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/Anagram.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/my/practice/PermutationOfString.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/PermutationOfString.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,7 +37,7 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Anagram">
+  <component name="RunManager" selected="Application.PermutationOfString">
     <configuration name="Anagram" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.Anagram" />
       <module name="javapractice" />
@@ -77,6 +77,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="PermutationOfString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.PermutationOfString" />
+      <module name="javapractice" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="javapractice.my.practice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="RecursiveOutput" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.RecursiveOutput" />
       <module name="javapractice" />
@@ -90,26 +103,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="RemoveDuplicateFromSortedArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.leetcode.arrays.RemoveDuplicateFromSortedArray" />
-      <module name="javapractice" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="javapractice.leetcode.arrays.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.PermutationOfString" />
         <item itemvalue="Application.Anagram" />
         <item itemvalue="Application.LongestSubstringWithoutRepeatingChar" />
         <item itemvalue="Application.PasswordOperations" />
         <item itemvalue="Application.RecursiveOutput" />
-        <item itemvalue="Application.RemoveDuplicateFromSortedArray" />
       </list>
     </recent_temporary>
   </component>
