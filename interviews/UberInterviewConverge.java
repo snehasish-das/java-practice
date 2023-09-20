@@ -1,4 +1,4 @@
-package javapractice;
+package javapractice.interviews;
 
 import java.util.Arrays;
 import java.util.HashSet;

@@ -1,4 +1,4 @@
-package javapractice;
+package javapractice.my.practice;
 
 //Write a java program to check whether one string is a rotation of another
 public class RotationOfString {

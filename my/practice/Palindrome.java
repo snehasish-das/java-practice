@@ -1,4 +1,4 @@
-package javapractice;
+package javapractice.my.practice;
 
 public class Palindrome {
     public static void main(String[] args) {

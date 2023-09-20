@@ -1,4 +1,4 @@
-package javapractice;
+package javapractice.my.practice;
 
 //Write a java program to reverse a given string with preserving the position of spaces
 public class ReverseStringWithSpace {

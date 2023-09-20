@@ -2,7 +2,7 @@
  * Reference https://www.baeldung.com/java-longest-substring-without-repeated-characters
   */
 
-package javapractice;
+package javapractice.my.practice;
 
 import java.util.HashMap;
 import java.util.HashSet;

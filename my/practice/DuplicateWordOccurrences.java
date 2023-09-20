@@ -1,4 +1,4 @@
-package javapractice;
+package javapractice.my.practice;
 
 import java.util.HashSet;
 import java.util.LinkedHashMap;
