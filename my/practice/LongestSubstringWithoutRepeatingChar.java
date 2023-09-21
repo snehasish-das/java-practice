@@ -26,7 +26,8 @@ public class LongestSubstringWithoutRepeatingChar {
     private static String optimizedApproach(String input) {
         Map<Character, Integer> visited = new HashMap<>();
         String output = "";
-        for (int start = 0, end = 0; end < input.length(); end++) {
+        int  start = 0;
+        for (int end = 0; end < input.length(); end++) {
             char currChar = input.charAt(end);
 
             //check if the character is already visited, if yes then re-initialize start

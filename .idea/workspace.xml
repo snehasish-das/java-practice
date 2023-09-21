@@ -2,12 +2,11 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="abd9323c-41fd-4dc2-b2cd-52d4080d2e6c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/interviews/MissingNumberZ.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my/practice/LongestSequenceOfOnes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my/practice/StringSequence.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my/practice/Divisible.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/Divisible.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my/practice/DuplicateWordOccurrences.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/DuplicateWordOccurrences.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my/practice/GenericClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/GenericClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my/practice/ReverseStringWithSpace.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/ReverseStringWithSpace.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my/practice/StackOfBraces.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/StackOfBraces.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/my/practice/LongestSubstringWithoutRepeatingChar.java" beforeDir="false" afterPath="$PROJECT_DIR$/my/practice/LongestSubstringWithoutRepeatingChar.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,7 +40,7 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Divisible">
+  <component name="RunManager" selected="Application.LongestSequenceOfOnes">
     <configuration name="Divisible" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.Divisible" />
       <module name="javapractice" />
@@ -55,8 +54,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DuplicateWordOccurrences" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.DuplicateWordOccurrences" />
+    <configuration name="LongestSequenceOfOnes" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.LongestSequenceOfOnes" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -68,8 +67,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="GenericClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.GenericClass" />
+    <configuration name="LongestSubstringWithoutRepeatingChar" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.LongestSubstringWithoutRepeatingChar" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -81,12 +80,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SquareArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.SquareArray" />
+    <configuration name="MissingNumberZ" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.interviews.MissingNumberZ" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="javapractice.my.practice.*" />
+          <option name="PATTERN" value="javapractice.interviews.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -94,8 +93,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StackOfBraces" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.StackOfBraces" />
+    <configuration name="StringSequence" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="javapractice.my.practice.StringSequence" />
       <module name="javapractice" />
       <extension name="coverage">
         <pattern>
@@ -109,11 +108,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.LongestSequenceOfOnes" />
+        <item itemvalue="Application.StringSequence" />
+        <item itemvalue="Application.LongestSubstringWithoutRepeatingChar" />
+        <item itemvalue="Application.MissingNumberZ" />
         <item itemvalue="Application.Divisible" />
-        <item itemvalue="Application.GenericClass" />
-        <item itemvalue="Application.DuplicateWordOccurrences" />
-        <item itemvalue="Application.StackOfBraces" />
-        <item itemvalue="Application.SquareArray" />
       </list>
     </recent_temporary>
   </component>
