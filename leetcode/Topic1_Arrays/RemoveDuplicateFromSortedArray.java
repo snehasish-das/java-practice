@@ -1,4 +1,4 @@
-package javapractice.leetcode.arrays;
+package javapractice.leetcode.Topic1_Arrays;
 
 import java.util.Arrays;
 
