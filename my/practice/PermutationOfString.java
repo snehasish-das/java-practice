@@ -18,7 +18,7 @@ public class PermutationOfString {
         for (int i = 0; i < str.length(); i++) {
             // Rest of the string after excluding the ith character
             String ros = str.substring(0, i) + str.substring(i + 1);
-            // Recurvise call
+            // Recursive call
             printPermutation(ros, ans + str.charAt(i));
         }
     }
