@@ -9,7 +9,7 @@ public class PermutationOfString {
     // Function to print all the permutations of str
     private static void printPermutation(String str, String ans)
     {
-        // If string is empty
+        // If string is empty, break condition
         if (str.length() == 0) {
             System.out.print(ans + " ");
             return;
@@ -18,7 +18,7 @@ public class PermutationOfString {
         for (int i = 0; i < str.length(); i++) {
             // Rest of the string after excluding the ith character
             String ros = str.substring(0, i) + str.substring(i + 1);
-            // Recurvise call
+            // Recursive call
             printPermutation(ros, ans + str.charAt(i));
         }
     }
