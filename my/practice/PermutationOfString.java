@@ -9,7 +9,7 @@ public class PermutationOfString {
     // Function to print all the permutations of str
     private static void printPermutation(String str, String ans)
     {
-        // If string is empty, break condition
+        // If string is empty
         if (str.length() == 0) {
             System.out.print(ans + " ");
             return;

@@ -19,10 +19,12 @@ import java.util.HashMap;
  */
 public class FirstUniqueChar {
     public static void main(String[] args) {
-        System.out.println("Output using HashMap:"+firstUniqChar("ddddccbba"));
+        System.out.println("Output using HashMap:"+firstUniqChar("vddevdccbba"));
+        System.out.println("Output using ASCII:"+firstUniqUsingAscii("vddevdccbba"));
+        System.out.println("Output using Single Loop:"+firstUniqCharUsingSingleLoop("vddevdccbba"));
     }
-    public static int firstUniqChar(String s) {
-        char uniqueChar;
+
+    public static char firstUniqChar(String s) {
         HashMap<Character,Integer> map = new HashMap<>();
         for(int i=0; i<s.length(); i++){
             char c = s.charAt(i);
@@ -35,10 +37,35 @@ public class FirstUniqueChar {
 
         for(int i=0; i<s.length(); i++){
             if(map.get(s.charAt(i)) == 1){
-                return i+1;
+                return s.charAt(i);
             }
         }
 
-        return -1;
+        return '_';
+    }
+
+    public static char firstUniqUsingAscii(String str){
+        int[] charCounts = new int[26];
+        for(int i = 0; i<str.length(); i++){
+            int index = str.charAt(i)-'a';
+            charCounts[index]++;
+        }
+
+        for(int i = 0; i<str.length(); i++) {
+            int index = str.charAt(i)-'a';
+            if(charCounts[index] < 2){
+                return str.charAt(i);
+            }
+        }
+        return '_';
+    }
+
+    public static char firstUniqCharUsingSingleLoop(String s){
+        for(int i=0; i<s.length(); i++){
+            if(s.indexOf(s.charAt(i)) == s.lastIndexOf(s.charAt(i))){
+                return s.charAt(i);
+            }
+        }
+        return '_';
     }
 }
